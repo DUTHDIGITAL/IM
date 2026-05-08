@@ -1,0 +1,331 @@
+# IMDIAM Website Design Direction
+
+Use the attached Stripe design system only as a structural inspiration.
+
+Do not copy Stripe.
+Do not recreate Stripe colors.
+Do not make the website look like a SaaS, fintech, payment platform, dashboard product, or tech startup.
+
+IMDIAM is not:
+- a jewelry e-commerce website
+- a diamond marketplace
+- a product catalog
+- a SaaS platform
+- a fintech company
+
+IMDIAM is a premium B2B field relay in Surat for professional jewelry projects.
+
+The website must express:
+- premium B2B trust
+- modern luxury
+- calm authority
+- precision
+- jewelry and diamond expertise
+- structured project follow-up
+- sourcing and confection coordination
+- field presence in Surat
+- professional seriousness
+- human but discreet support
+
+## What to keep from Stripe
+
+Keep:
+- strong page structure
+- premium spacing
+- clear section hierarchy
+- clean cards
+- subtle gradients
+- refined CTA hierarchy
+- polished B2B feeling
+- smooth transitions between sections
+- elegant white space
+- professional credibility
+
+## What to avoid from Stripe
+
+Avoid:
+- SaaS dashboard feeling
+- payment / fintech atmosphere
+- too many product mockups
+- too much blue / indigo
+- startup aesthetic
+- overly abstract visuals
+- fake app screens
+- financial-data style
+- too many gradients
+- tech-heavy layout
+
+## IMDIAM Brand Colors
+
+Use these colors instead of Stripe colors:
+
+- Deep violet: #2C1D58
+- Soft white: #FFFFFF
+- Very light lavender / off-white: #F7F5FB
+- Pink gold accent: #F7CDC9
+- Light blue accent, very rare: #5257BA
+- Dark text: #1C1C1C
+- Muted text: #6F6A7A
+- Light border: #E8E1F2
+
+Deep violet is the main emotional brand color.
+White is the main clarity color.
+Pink gold is only for refined accents: buttons, small lines, dividers, hover states.
+Light blue should be used very rarely for a modern digital touch.
+
+## Typography
+
+Use:
+- Arial, Helvetica, sans-serif
+
+Titles:
+- uppercase
+- refined letter spacing
+- clean and professional
+- not decorative
+
+Body text:
+- simple
+- readable
+- professional
+- not too small
+
+Avoid:
+- serif luxury fonts
+- overly decorative fonts
+- heavy bold typography everywhere
+- old-school jewelry typography
+
+## Visual Style
+
+The website should feel like:
+
+70% premium B2B consulting website  
+20% discreet jewelry atelier / sourcing company  
+10% modern luxury brand
+
+Use:
+- large sections
+- refined spacing
+- thin lines
+- premium cards
+- dark violet editorial sections
+- soft white content sections
+- subtle pink gold details
+- real or realistic photography
+- clean process blocks
+- project-follow-up sections
+- calm professional rhythm
+
+Avoid:
+- black and gold cliché luxury
+- product grids
+- cart / checkout feeling
+- aggressive sales design
+- flashy animations
+- glamour model photos
+- cheap diamond stock imagery
+- overdesigned AI look
+
+## Photography Direction
+
+Use images such as:
+- diamond inspection
+- stone held with tweezers
+- diamond with certificate
+- jewelry workshop hands
+- jewelry being checked
+- sketch + stone + project document
+- professional desk with brief and jewelry elements
+- discreet Surat field / workshop atmosphere
+
+Avoid:
+- models wearing jewelry like a fashion campaign
+- flashy luxury lifestyle
+- generic diamond on black background
+- overly glamorous e-commerce photos
+- images that imply instant purchase or guaranteed result
+
+## Homepage Structure
+
+Create a homepage with these sections:
+
+1. Hero section  
+2. Three ways to move forward with IMDIAM  
+3. Why IMDIAM  
+4. Project process  
+5. Field proof / projects followed  
+6. Guide / educational section  
+7. Final CTA
+
+## Hero Section
+
+Small label:
+IMDIAM — RELAIS TERRAIN À SURAT
+
+H1:
+RELAIS TERRAIN À SURAT POUR VOS PROJETS BIJOUX
+
+Subtitle:
+IMDIAM accompagne les professionnels de la bijouterie dans le sourcing de pierres, la confection de bijoux, la coordination atelier et le suivi terrain depuis Surat.
+
+Primary CTA:
+ENVOYER UN BRIEF PROJET
+
+Secondary CTA:
+VOIR LE PROCESSUS
+
+Reassurance text:
+Chaque demande est étudiée selon le brief, la faisabilité, les critères transmis et les informations disponibles.
+
+Design:
+- premium editorial hero
+- deep violet atmosphere
+- large refined title
+- text aligned left
+- image on the right or full-width background with overlay
+- pink gold CTA
+- subtle line detail
+- no aggressive sales feeling
+
+## Section 2 — Three Ways
+
+Title:
+TROIS FAÇONS D’AVANCER AVEC IMDIAM
+
+Cards:
+
+1. PROJET BIJOU COMPLET  
+For professional projects that need a global view: stone, design, confection, constraints, validations and follow-up.
+
+2. CONFECTION BIJOU  
+For projects to be made from a photo, inspiration, available stone or specific professional need.
+
+3. SOURCING DIAMANT  
+For professionals who need to search, compare or analyze stones according to project criteria.
+
+Design:
+- white or very light background
+- 3 premium cards
+- thin violet borders
+- pink gold accent line
+- photo crop at the top of each card
+- CTA as refined text link or subtle button
+
+## Section 3 — Why IMDIAM
+
+Title:
+UNE APPROCHE CLAIRE, HUMAINE ET DOCUMENTÉE
+
+Trust points:
+- RELAIS TERRAIN À SURAT
+- LECTURE PROFESSIONNELLE DU BRIEF
+- SOURCING ET CONFECTION CONNECTÉS
+- SUIVI DOCUMENTÉ
+
+Design:
+- deep violet background
+- white text
+- 2x2 grid
+- thin pink gold dividers
+- optional vertical workshop / inspection image
+- premium and structured
+
+## Section 4 — Process
+
+Title:
+COMMENT SE DÉROULE UN PROJET ?
+
+Steps:
+1. VOUS ENVOYEZ UN BRIEF
+2. IMDIAM ANALYSE LA DEMANDE
+3. LES OPTIONS SONT ÉTUDIÉES
+4. LES ÉLÉMENTS SONT TRANSMIS
+5. LE PROJET AVANCE PAR VALIDATION
+
+Design:
+- clean white background
+- elegant timeline
+- horizontal on desktop
+- vertical on mobile
+- pink gold numbers
+- thin violet lines
+- very structured and professional
+
+## Section 5 — Field Proof
+
+Title:
+DES PROJETS SUIVIS AVEC MÉTHODE
+
+Cards:
+- SOURCING DE PIERRE
+- CONFECTION À PARTIR D’UNE INSPIRATION
+- SUIVI ATELIER À SURAT
+- CONTRÔLE AVANT VALIDATION
+
+Design:
+- soft white or light lavender background
+- 2x2 grid
+- real field photos
+- short text
+- no exaggerated promise
+- no “before/after” sales style
+
+## Section 6 — Guide
+
+Title:
+MIEUX PRÉPARER VOTRE PROJET
+
+Cards:
+- PRÉPARER UN BRIEF BIJOU
+- COMPRENDRE LES 4C DU DIAMANT
+- CERTIFICAT DIAMANT : CE QU’IL FAUT VÉRIFIER
+- ÉTAPES D’UNE CONFECTION BIJOU
+
+Design:
+- editorial
+- simple
+- clean
+- secondary importance
+- should not dominate the homepage
+
+## Final CTA
+
+Title:
+VOUS AVEZ UN PROJET BIJOU À PRÉSENTER ?
+
+Text:
+Envoyez les informations disponibles : type de bijou, pierre, inspiration, contraintes, délai souhaité, budget approximatif et fichiers utiles.
+
+CTA:
+ENVOYER UN BRIEF PROJET
+
+Design:
+- deep violet background
+- white text
+- pink gold button
+- large breathing space
+- short and premium
+
+## Important Rules
+
+Never promise:
+- best price
+- fast delivery
+- guaranteed availability
+- guaranteed feasibility
+- guaranteed certification
+- instant quotation
+- fixed production capacity
+- guaranteed timeline
+
+The website should feel premium, serious, calm and professional.
+
+Use Stripe only for:
+- structure
+- spacing
+- section rhythm
+- B2B clarity
+- polished layout quality
+
+But the final result must feel fully IMDIAM.
